@@ -1,5 +1,3 @@
-# mcbemobiletiers.github.io
-TOP MOBILE PLAYERS FROM AS, NA, EU!
 <!DOCTYPE html>
 <html lang="en">
 <head>
